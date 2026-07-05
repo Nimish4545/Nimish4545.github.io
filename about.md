@@ -5,7 +5,7 @@ subtitle: The short version of a long story.
 permalink: /about/
 ---
 
-Hi, I'm [Your Name] — welcome to my little corner of the internet.
+Hi there, I'm Nimish — welcome to my little corner of the internet.
 
 This space is part journal, part archive: a place where I write down the stories I want to remember, the books and films that shaped how I think, the music I keep coming back to, and the things I build in between.
 

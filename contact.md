@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Contact Me
-subtitle: I'd love to hear from you.
+subtitle: I'd love to hear from you
 permalink: /contact/
 ---
 
@@ -32,7 +32,8 @@ permalink: /contact/
 </form>
 
 <div class="social-links">
-  <a href="mailto:your.email@example.com">Email</a>
-  <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
-  <a href="https://instagram.com/yourusername" target="_blank" rel="noopener">Instagram</a>
+  <a href="mailto:nimish2007bansal@gmail.com">Email</a>
+  <a href="https://github.com/Nimish4545" target="_blank" rel="noopener">GitHub</a>
+  <a href="https://linkedin.com/in/nimish-bansal45" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://instagram.com/nimish_45" target="_blank" rel="noopener">Instagram</a>
 </div>
