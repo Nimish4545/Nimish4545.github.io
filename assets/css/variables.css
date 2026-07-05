@@ -1,0 +1,53 @@
+/*
+  Design tokens — the single source of truth for color in this site.
+  Change a value here and it updates everywhere. Do not hardcode
+  colors anywhere else in the CSS.
+*/
+
+:root {
+  /* Light mode (default) */
+  --bg: #F3F6F1;
+  --text: #2E3A38;
+  --text-muted: #5C6B67;
+  --accent: #E8B4A0;
+  --accent-strong: #DE967D;
+  --selection-bg: #F3D9CD;
+  --secondary: #A8C3A0;
+  --tertiary: #C9B8D8;
+  --card-bg: #FFFFFF;
+  --border: #E1E6DD;
+  --shadow: 0 4px 16px rgba(46, 58, 56, 0.08);
+
+  /* Layout */
+  --nav-width: 72px;
+  --nav-bottom-height: 64px;
+  --max-content-width: 760px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+
+  /* Type */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Karla", -apple-system, sans-serif;
+  --font-mono: "Space Mono", "Courier New", monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #1E2624;
+  --text: #EDEAE3;
+  --text-muted: #A9B3AE;
+  --accent: #D99B85;
+  --accent-strong: #E5AC98;
+  --selection-bg: #4A3B36;
+  --secondary: #7A9873;
+  --tertiary: #8E7BA3;
+  --card-bg: #26302D;
+  --border: #37423E;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Text selection highlight — light peach in both themes */
+::selection {
+  background-color: var(--selection-bg);
+  color: var(--text);
+}

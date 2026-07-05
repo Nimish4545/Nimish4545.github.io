@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<div class="container">
+  <div class="page-title">
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p>{{ page.subtitle }}</p>{% endif %}
+  </div>
+
+  {% assign entries = site[page.collection_key] | sort: "date" | reverse %}
+
+  {% if entries.size > 0 %}
+    <div class="entry-grid">
+      {% for entry in entries %}
+        <article class="entry-card">
+          {% if entry.cover_image %}
+            <a href="{{ entry.url | relative_url }}">
+              <img src="{{ entry.cover_image | relative_url }}" alt="">
+            </a>
+          {% endif %}
+          <span class="meta">{{ entry.date | date: "%b %-d, %Y" }}</span>
+          <h3><a href="{{ entry.url | relative_url }}">{{ entry.title }}</a></h3>
+          {% if entry.excerpt %}<p>{{ entry.excerpt | strip_html | truncate: 120 }}</p>{% endif %}
+          {% if entry.tags %}
+            <div class="tag-list">
+              {% for tag in entry.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+            </div>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="meta">Nothing here yet — check back soon.</p>
+  {% endif %}
+</div>

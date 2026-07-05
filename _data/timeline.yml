@@ -1,0 +1,16 @@
+# Highlights strip on the Home page.
+# Add a new highlight by adding one entry here — no HTML editing needed.
+# Keep them in chronological order (oldest first).
+
+- date: "2019"
+  label: "Started writing"
+- date: "2020"
+  label: "Picked up the guitar"
+- date: "2022"
+  label: "First solo trip abroad"
+- date: "2023"
+  label: "Shipped my first side project"
+- date: "2024"
+  label: "Started this journal"
+- date: "2026"
+  label: "You are here"

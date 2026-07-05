@@ -1,0 +1,101 @@
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, h1, h2, h3, h4, p, ul, ol, figure {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--accent-strong);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Base */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  /* Reserve space for nav so content never sits under it */
+  padding-left: calc(var(--nav-width) + 24px);
+  padding-bottom: 0;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+h1 { font-size: 2.4rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.3rem; }
+
+.eyebrow, .meta, time, .tag {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Layout primitives */
+.container {
+  max-width: var(--max-content-width);
+  margin: 0 auto;
+  padding: 48px 24px 96px;
+}
+
+.page-title {
+  margin-bottom: 32px;
+}
+
+.page-title p {
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+/* Mobile: nav moves to bottom bar, so free up the left padding */
+@media (max-width: 767px) {
+  body {
+    padding-left: 0;
+    padding-bottom: var(--nav-bottom-height);
+  }
+}

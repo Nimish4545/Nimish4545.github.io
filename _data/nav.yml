@@ -1,0 +1,48 @@
+# Single source of truth for the vertical/bottom navigation.
+# Add, remove, or reorder sections by editing this list only —
+# navbar.html loops over this automatically.
+
+- key: about
+  label: About
+  url: /about/
+  icon: user
+
+- key: stories
+  label: Stories
+  url: /stories/
+  icon: book-open
+
+- key: anime-cinema
+  label: Anime & Cinema
+  url: /anime-cinema/
+  icon: film
+
+- key: books
+  label: Books
+  url: /books/
+  icon: book
+
+- key: poetry
+  label: Poetry
+  url: /poetry/
+  icon: feather
+
+- key: music
+  label: Music
+  url: /music/
+  icon: music
+
+- key: projects
+  label: Projects
+  url: /projects/
+  icon: code
+
+- key: random
+  label: Random
+  url: /random/
+  icon: shuffle
+
+- key: contact
+  label: Contact
+  url: /contact/
+  icon: mail

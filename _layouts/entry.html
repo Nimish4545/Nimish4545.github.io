@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<div class="container">
+  <div class="entry-header">
+    <span class="meta">{{ page.section }} · {{ page.date | date: "%B %-d, %Y" }}</span>
+    <h1>{{ page.title }}</h1>
+    {% if page.tags %}
+      <div class="tag-list">
+        {% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+      </div>
+    {% endif %}
+  </div>
+
+  {% if page.cover_image %}
+    <img class="entry-cover" src="{{ page.cover_image | relative_url }}" alt="">
+  {% endif %}
+
+  <div class="entry-body">
+    {{ content }}
+  </div>
+
+  <a class="back-link" href="{{ page.section_url | relative_url }}">&larr; back to {{ page.section }}</a>
+</div>

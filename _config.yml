@@ -1,0 +1,100 @@
+title: Your Name
+tagline: A life journal
+description: >-
+  A personal corner of the internet — stories, experiences, and the things I love.
+author: Your Name
+email: your.email@example.com
+baseurl: ""
+url: "https://username.github.io"
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+
+collections:
+  stories:
+    output: true
+    permalink: /stories/:path/
+  anime-cinema:
+    output: true
+    permalink: /anime-cinema/:path/
+  books:
+    output: true
+    permalink: /books/:path/
+  poetry:
+    output: true
+    permalink: /poetry/:path/
+  music:
+    output: true
+    permalink: /music/:path/
+  projects:
+    output: true
+    permalink: /projects/:path/
+  random:
+    output: true
+    permalink: /random/:path/
+
+# Default front matter per collection/page type
+defaults:
+  - scope:
+      path: ""
+      type: "stories"
+    values:
+      layout: "entry"
+      section: "Stories and Experiences"
+      section_url: "/stories/"
+  - scope:
+      path: ""
+      type: "anime-cinema"
+    values:
+      layout: "entry"
+      section: "Anime and Cinema"
+      section_url: "/anime-cinema/"
+  - scope:
+      path: ""
+      type: "books"
+    values:
+      layout: "entry"
+      section: "Books"
+      section_url: "/books/"
+  - scope:
+      path: ""
+      type: "poetry"
+    values:
+      layout: "entry"
+      section: "Poetry"
+      section_url: "/poetry/"
+  - scope:
+      path: ""
+      type: "music"
+    values:
+      layout: "entry"
+      section: "Music"
+      section_url: "/music/"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "entry"
+      section: "Projects"
+      section_url: "/projects/"
+  - scope:
+      path: ""
+      type: "random"
+    values:
+      layout: "entry"
+      section: "Random"
+      section_url: "/random/"
+  - scope:
+      path: ""
+    values:
+      layout: "page"
+
+# Exclude from build
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+plugins:
+  - jekyll-feed

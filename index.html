@@ -1,0 +1,23 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <img class="hero-photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Portrait of {{ site.author }}">
+  <h1>Hi, I'm {{ site.author }}.</h1>
+  <p class="tagline">{{ site.description }}</p>
+  <a class="btn-primary" href="{{ '/about/' | relative_url }}">Start Reading &rarr;</a>
+</section>
+
+<section class="timeline">
+  <h2>A few highlights</h2>
+  <div class="timeline-track">
+    {% for item in site.data.timeline %}
+      <div class="timeline-item">
+        <span class="timeline-dot"></span>
+        <span class="timeline-date">{{ item.date }}</span>
+        <span class="timeline-label">{{ item.label }}</span>
+      </div>
+    {% endfor %}
+  </div>
+</section>
