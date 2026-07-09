@@ -3,16 +3,23 @@
   box-sizing: border-box;
 }
 
-html, body, h1, h2, h3, h4, ul, ol, figure {
+html, body, h1, h2, h3, h4, figure {
   margin: 0;
   padding: 0;
+}
+
+ul, ol {
+  margin: 0 0 1.2em 0;
+  padding-left: 1.4em;
 }
 
 p {
   margin: 0 0 1.2em 0;
 }
 
-p:last-child {
+p:last-child,
+ul:last-child,
+ol:last-child {
   margin-bottom: 0;
 }
 
