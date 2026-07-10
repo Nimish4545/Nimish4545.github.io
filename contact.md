@@ -36,4 +36,5 @@ permalink: /contact/
   <a href="https://github.com/Nimish4545" target="_blank" rel="noopener">GitHub</a>
   <a href="https://linkedin.com/in/nimish-bansal45" target="_blank" rel="noopener">LinkedIn</a>
   <a href="https://instagram.com/nimish_45" target="_blank" rel="noopener">Instagram</a>
+  <a href="https://substack.com/@nimish45?utm_source=share&utm_medium=android&r=481at4" target="_blank" rel="noopener">Substack</a>
 </div>

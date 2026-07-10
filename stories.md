@@ -1,7 +1,7 @@
 ---
 layout: listing
 title: Stories and Experiences
-subtitle: Moments worth remembering
+subtitle: Snippets of my life
 permalink: /stories/
 collection_key: stories
 ---

@@ -1,7 +1,7 @@
 ---
 layout: listing
 title: Poetry
-subtitle: Some of my own writing.
+subtitle: The beauty of words
 permalink: /poetry/
 collection_key: poetry
 ---

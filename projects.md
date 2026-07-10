@@ -1,7 +1,7 @@
 ---
 layout: listing
 title: Projects
-subtitle: Things I've built.
+subtitle: Side hustles 
 permalink: /projects/
 collection_key: projects
 ---

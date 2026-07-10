@@ -1,7 +1,7 @@
 ---
 layout: listing
 title: Music
-subtitle: What's been on repeat.
+subtitle: Strings and chords
 permalink: /music/
 collection_key: music
 ---

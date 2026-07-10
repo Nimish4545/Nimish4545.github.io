@@ -1,7 +1,7 @@
 ---
 layout: listing
 title: Random
-subtitle: Everything else that doesn't fit a category.
+subtitle: Thoughts in the twilight
 permalink: /random/
 collection_key: random
 ---

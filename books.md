@@ -1,7 +1,7 @@
 ---
 layout: listing
 title: Books
-subtitle: Notes and reflections from my reading.
+subtitle: Reflections from my readings
 permalink: /books/
 collection_key: books
 ---
