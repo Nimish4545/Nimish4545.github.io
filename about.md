@@ -5,7 +5,7 @@ subtitle: Researcher . Writer . Guitarist
 permalink: /about/
 ---
 
-Hi there, I'm Nimish - *"A moment of certainity, a blink of an eye, a passing breeze of wind, as vast as oceans and as tiny as a thought, living in the quiet corners of ambition and life"*
+Hi there, I'm **Nimish** - *"A moment of certainity, a blink of an eye, a passing breeze of wind, as vast as oceans and as tiny as a thought, living in the quiet corners of ambition and life"*
 
 
 I was born on 20th July, 2002 to a middle class indian household in Ludhiana, Punjab. Originating from a conservative background, the world was small for me, but the walls of my heart prisoned the feathers of dreams and ambition, impatient to be set free. We as the Human form of life, have a tendency to gain immense knowledge and achieve heights we never reached before... and I had a part of it engraved within me as well.
