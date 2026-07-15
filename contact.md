@@ -32,9 +32,19 @@ permalink: /contact/
 </form>
 
 <div class="social-links">
-  <a href="mailto:nimish2007bansal@gmail.com">Email</a>
-  <a href="https://github.com/Nimish4545" target="_blank" rel="noopener">GitHub</a>
-  <a href="https://linkedin.com/in/nimish-bansal45" target="_blank" rel="noopener">LinkedIn</a>
-  <a href="https://instagram.com/nimish_45" target="_blank" rel="noopener">Instagram</a>
-  <a href="https://substack.com/@nimish45?utm_source=share&utm_medium=android&r=481at4" target="_blank" rel="noopener">Substack</a>
+  <a href="mailto:nimish2007bansal@gmail.com" class="social-icon" aria-label="Gmail">
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+  <a href="https://github.com/Nimish4545" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener">
+    <i class="fa-brands fa-github"></i>
+  </a>
+  <a href="https://linkedin.com/in/nimish-bansal45" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener">
+    <i class="fa-brands fa-linkedin"></i>
+  </a>
+  <a href="https://instagram.com/nimish_45" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+  <a href="https://substack.com/@nimish45?utm_source=share&utm_medium=android&r=481at4" class="social-icon" aria-label="Substack" target="_blank" rel="noopener">
+    <i class="fa-brands fa-substack"></i>
+  </a>
 </div>
